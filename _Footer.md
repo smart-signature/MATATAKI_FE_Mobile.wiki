@@ -1,1 +1,1 @@
-https://shimo.im/folder/YvzLdStmmYQas94m
+感谢使用智能签名wiki
