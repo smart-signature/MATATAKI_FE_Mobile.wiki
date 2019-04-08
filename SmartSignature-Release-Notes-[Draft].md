@@ -35,6 +35,8 @@ fix当输入http开头的官网时候会自动跳转到https://smartsignature.io
 
 +文章页面适配iphoneX
 
++支持使用short url访问文章页
+
 +现在可以成功得记录你的留言了
 
 +新增历史收益的总和数据
