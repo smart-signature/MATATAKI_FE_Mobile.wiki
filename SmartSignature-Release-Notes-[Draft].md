@@ -25,3 +25,15 @@ fix当输入http开头的官网时候会自动跳转到https://smartsignature.io
 
 ### 2019.04.08 release V1.0.0
 +修正主次版本号到V1.0+
+
++更新了网站favicon
+
++文章页底栏的功能按钮增加了icon
+
++文章页面适配iphoneX
+
++现在可以正常的留言评论了
+
++个人主页的layout更新
+
++新版的分享文案
